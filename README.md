@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/github/license/projectdiscovery/roundrobin)](LICENSE.md)
 ![Go version](https://img.shields.io/github/go-mod/go-version/projectdiscovery/roundrobin?filename=go.mod)
 [![Release](https://img.shields.io/github/release/projectdiscovery/roundrobin)](https://github.com/projectdiscovery/roundrobin/releases/)
-[![Checks](https://github.com/projectdiscovery/roundrobin/actions/workflows/build-test.yml/badge.svg)](https://github.com/projectdiscovery/roundrobin/actions/workflows/build-test.yml)
+[![Checks](https://github.com/projectdiscovery/roundrobin/actions/workflows/tests.yml/badge.svg)](https://github.com/projectdiscovery/roundrobin/actions/workflows/tests.yml)
 [![GoDoc](https://pkg.go.dev/badge/projectdiscovery/roundrobin)](https://pkg.go.dev/github.com/projectdiscovery/roundrobin)
 
 
